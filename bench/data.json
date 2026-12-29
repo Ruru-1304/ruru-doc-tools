@@ -1,0 +1,353 @@
+{
+ "contradiction": [
+  {
+   "a": "Le serveur redémarre chaque dimanche à 4 h.",
+   "b": "Le redémarrage hebdomadaire du serveur a lieu le lundi matin.",
+   "contradictory": true
+  },
+  {
+   "a": "Le serveur redémarre chaque dimanche à 4 h.",
+   "b": "Une sauvegarde est faite chaque nuit à 3 h.",
+   "contradictory": false
+  },
+  {
+   "a": "Clara n'a jamais eu de vélo.",
+   "b": "Clara a vendu son vélo rouge l'an dernier.",
+   "contradictory": true
+  },
+  {
+   "a": "Clara a un vélo rouge.",
+   "b": "Le vélo de Clara est au garage pour réparation.",
+   "contradictory": false
+  },
+  {
+   "a": "La sauvegarde conserve quatorze jours.",
+   "b": "Les archives de plus de deux semaines sont supprimées.",
+   "contradictory": false
+  },
+  {
+   "a": "La sauvegarde conserve quatorze jours.",
+   "b": "Les archives sont gardées un mois entier.",
+   "contradictory": true
+  },
+  {
+   "a": "Le disque a une capacité de 4 To.",
+   "b": "Il reste 1 To libre sur le disque.",
+   "contradictory": false
+  },
+  {
+   "a": "Le disque a une capacité de 4 To.",
+   "b": "Le disque de 2 To contient tous les films.",
+   "contradictory": false
+  },
+  {
+   "a": "Paul habite Lyon depuis 2019.",
+   "b": "En 2022, Paul a quitté Lyon pour Nantes.",
+   "contradictory": false
+  },
+  {
+   "a": "Paul habite Lyon depuis toujours.",
+   "b": "Paul a grandi à Nantes.",
+   "contradictory": true
+  },
+  {
+   "a": "Le port de l'API est 8120.",
+   "b": "L'API écoute sur 8137.",
+   "contradictory": true
+  },
+  {
+   "a": "L'API écoutait sur 8120 en janvier.",
+   "b": "Depuis février, l'API écoute sur 8137.",
+   "contradictory": false
+  },
+  {
+   "a": "Aucun fichier n'a été perdu.",
+   "b": "Trois photos manquent à l'arrivée.",
+   "contradictory": true
+  },
+  {
+   "a": "Aucun fichier n'a été perdu.",
+   "b": "Le transfert a pris deux heures.",
+   "contradictory": false
+  },
+  {
+   "a": "Léa est végétarienne.",
+   "b": "Léa commande toujours l'entrecôte.",
+   "contradictory": true
+  },
+  {
+   "a": "Léa est végétarienne.",
+   "b": "Léa a cuisiné un curry de lentilles.",
+   "contradictory": false
+  },
+  {
+   "a": "Le réservoir est à moitié plein.",
+   "b": "Le réservoir est à moitié vide.",
+   "contradictory": false
+  },
+  {
+   "a": "La réunion dure une heure.",
+   "b": "La réunion commence à 14 h et finit à 14 h 30.",
+   "contradictory": true
+  },
+  {
+   "a": "Le film dure 2 h 10.",
+   "b": "Le film fait 130 minutes.",
+   "contradictory": false
+  },
+  {
+   "a": "Le colis pèse 2 kg.",
+   "b": "Le colis pèse 2 000 g.",
+   "contradictory": false
+  },
+  {
+   "a": "Marc est le frère aîné de Julie.",
+   "b": "Julie est née avant Marc.",
+   "contradictory": true
+  },
+  {
+   "a": "Marc est le frère aîné de Julie.",
+   "b": "Julie a trois ans de moins que Marc.",
+   "contradictory": false
+  },
+  {
+   "a": "Tous les capteurs sont en ligne.",
+   "b": "Le capteur du garage ne répond plus.",
+   "contradictory": true
+  },
+  {
+   "a": "La plupart des capteurs sont en ligne.",
+   "b": "Le capteur du garage ne répond plus.",
+   "contradictory": false
+  },
+  {
+   "a": "Le logiciel est gratuit.",
+   "b": "La licence coûte 30 euros par an.",
+   "contradictory": true
+  },
+  {
+   "a": "Le logiciel est gratuit pour un usage personnel.",
+   "b": "La licence professionnelle coûte 30 euros par an.",
+   "contradictory": false
+  },
+  {
+   "a": "La porte s'ouvre vers l'intérieur.",
+   "b": "Il faut tirer la porte depuis l'intérieur pour l'ouvrir.",
+   "contradictory": false
+  },
+  {
+   "a": "Le train arrive à 18 h 05.",
+   "b": "Le train part de Dijon à 16 h 30.",
+   "contradictory": false
+  },
+  {
+   "a": "Il n'y a qu'une clé, celle de Sam.",
+   "b": "Nadia a ouvert avec sa propre clé.",
+   "contradictory": true
+  },
+  {
+   "a": "Le mode nuit est désactivé.",
+   "b": "Le mode nuit s'active automatiquement à 22 h.",
+   "contradictory": true
+  }
+ ],
+ "support": {
+  "extract": "Le moteur pas à pas NX-17 avance de 1,8 degré par impulsion, soit 200 pas par tour. Alimenté en 24 V, il fournit un couple de maintien de 0,45 N·m. Au-delà de 600 tours par minute, le couple chute fortement et des pas peuvent être perdus. Le pilote réduit le courant de moitié après deux secondes d'arrêt pour limiter l'échauffement. Le fabricant déconseille de débrancher le moteur sous tension, car la surtension peut détruire le pilote. Le micropas améliore la régularité du mouvement mais pas la précision absolue.",
+  "claims": [
+   {
+    "claim": "Il faut 200 impulsions pour un tour complet.",
+    "supported": true
+   },
+   {
+    "claim": "Le moteur fait un tour en 180 impulsions.",
+    "supported": false
+   },
+   {
+    "claim": "Débrancher le moteur sous tension peut abîmer le pilote.",
+    "supported": true
+   },
+   {
+    "claim": "Le moteur pèse environ 300 grammes.",
+    "supported": false
+   },
+   {
+    "claim": "Le courant est réduit quand le moteur est à l'arrêt depuis deux secondes.",
+    "supported": true
+   },
+   {
+    "claim": "Le micropas double la précision absolue.",
+    "supported": false
+   },
+   {
+    "claim": "À 800 tours par minute, le moteur risque de perdre des pas.",
+    "supported": true
+   },
+   {
+    "claim": "Le couple de maintien vaut 0,45 N·m en 12 V.",
+    "supported": false
+   },
+   {
+    "claim": "Le micropas rend le mouvement plus régulier.",
+    "supported": true
+   },
+   {
+    "claim": "Le fabricant recommande un radiateur sur le pilote.",
+    "supported": false
+   },
+   {
+    "claim": "Cent impulsions font tourner l'axe d'un demi-tour.",
+    "supported": true
+   },
+   {
+    "claim": "Le pilote coupe totalement le courant à l'arrêt.",
+    "supported": false
+   },
+   {
+    "claim": "La réduction de courant sert à limiter l'échauffement.",
+    "supported": true
+   },
+   {
+    "claim": "Le moteur NX-17 est garanti deux ans.",
+    "supported": false
+   },
+   {
+    "claim": "Une surtension est possible si l'on débranche le moteur sous tension.",
+    "supported": true
+   },
+   {
+    "claim": "Le couple augmente avec la vitesse.",
+    "supported": false
+   },
+   {
+    "claim": "Le moteur avance de 1,8 degré à chaque impulsion.",
+    "supported": true
+   },
+   {
+    "claim": "Le moteur NX-17 convient aux imprimantes 3D.",
+    "supported": false
+   },
+   {
+    "claim": "Dix impulsions correspondent à 18 degrés.",
+    "supported": true
+   },
+   {
+    "claim": "Le couple chute à partir de 60 tours par minute.",
+    "supported": false
+   }
+  ]
+ },
+ "fix": [
+  {
+   "code": "def moyenne(xs):\n    total = 0\n    for x in xs:\n        total += x\n    return total / (len(xs) - 1)",
+   "goal": "Moyenne d'une liste ; 0 si elle est vide.",
+   "tests": "assert moyenne([2,4,6])==4\nassert moyenne([])==0\nassert moyenne([5])==5"
+  },
+  {
+   "code": "def ajoute(x, liste=[]):\n    liste.append(x)\n    return liste",
+   "goal": "Renvoie une liste contenant liste + [x] ; sans liste fournie, une nouvelle liste. Ne modifie pas la liste reçue.",
+   "tests": "assert ajoute(1)==[1]\nassert ajoute(2)==[2]\na=[1]\nassert ajoute(2,a)==[1,2] and a==[1]"
+  },
+  {
+   "code": "def bissextile(a):\n    return a % 4 == 0",
+   "goal": "Année bissextile grégorienne.",
+   "tests": "assert bissextile(2024) and bissextile(2000)\nassert not bissextile(1900) and not bissextile(2023)"
+  },
+  {
+   "code": "def cherche(t, v):\n    g, d = 0, len(t)\n    while g < d:\n        m = (g + d) // 2\n        if t[m] < v:\n            g = m\n        else:\n            d = m\n    return g if t[g] == v else -1",
+   "goal": "Indice de v dans la liste triée t, ou -1.",
+   "tests": "assert cherche([1,3,5],3)==1\nassert cherche([1,3,5],5)==2\nassert cherche([1,3,5],9)==-1\nassert cherche([],1)==-1"
+  },
+  {
+   "code": "def duree(s):\n    h, m = s.split(':')\n    return int(h) * 60 + int(m)",
+   "goal": "Durée en secondes de 'h:mm:ss' ou 'mm:ss'.",
+   "tests": "assert duree('1:02:03')==3723\nassert duree('02:05')==125"
+  },
+  {
+   "code": "def sans_doublons(xs):\n    return list(set(xs))",
+   "goal": "Retire les doublons en gardant l'ordre d'apparition.",
+   "tests": "assert sans_doublons([3,1,3,2,1])==[3,1,2]\nassert sans_doublons([10,9,8,10])==[10,9,8]"
+  },
+  {
+   "code": "def taille(o):\n    for u in ['o','Ko','Mo','Go']:\n        if o < 1000:\n            return f'{o:.1f} {u}'\n        o /= 1024",
+   "goal": "Taille lisible en puissances de 1024 (o, Ko, Mo, Go, To), une décimale.",
+   "tests": "assert taille(1023)=='1023.0 o'\nassert taille(1024)=='1.0 Ko'\nassert taille(1024**4)=='1.0 To'"
+  },
+  {
+   "code": "def fusion(a, b):\n    r = []\n    while a and b:\n        r.append(a.pop(0) if a[0] < b[0] else b.pop(0))\n    return r",
+   "goal": "Fusionne deux listes triées sans les modifier.",
+   "tests": "x,y=[1,4],[2,3,9]\nassert fusion(x,y)==[1,2,3,4,9]\nassert x==[1,4] and y==[2,3,9]\nassert fusion([],[1])==[1]"
+  },
+  {
+   "code": "import re\ndef liens(t):\n    return re.findall(r'<a href=\"(.*)\">', t)",
+   "goal": "Toutes les adresses href des balises <a> (d'autres attributs peuvent suivre).",
+   "tests": "assert liens('<a href=\"x\">1</a><a href=\"y\">2</a>')==['x','y']\nassert liens('<a href=\"z\" class=\"c\">')==['z']"
+  },
+  {
+   "code": "def lots(xs, n):\n    return [xs[i:i+n] for i in range(0, len(xs) - n, n)]",
+   "goal": "Découpe en lots de n, le dernier pouvant être plus court.",
+   "tests": "assert lots([1,2,3,4,5],2)==[[1,2],[3,4],[5]]\nassert lots([1,2],2)==[[1,2]]\nassert lots([],3)==[]"
+  }
+ ],
+ "write": [
+  {
+   "goal": "fusionner(intervalles) : reçoit une liste de couples (début, fin), dans le désordre, et renvoie la liste triée des intervalles fusionnés. Deux intervalles qui se touchent, comme (1,2) et (2,3), fusionnent. L'entrée ne doit pas être modifiée.",
+   "solution": "def fusionner(v):\n r=[]\n for a,b in sorted(v):\n  if r and a<=r[-1][1]: r[-1]=(r[-1][0],max(b,r[-1][1]))\n  else: r.append((a,b))\n return r",
+   "tests": "e=[(5,7),(1,2),(2,3),(6,6)]; assert [tuple(x) for x in fusionner(e)]==[(1,3),(5,7)]; assert e==[(5,7),(1,2),(2,3),(6,6)]; assert fusionner([])==[]; assert [tuple(x) for x in fusionner([(1,10),(2,3),(11,12)])]==[(1,10),(11,12)]"
+  },
+  {
+   "goal": "duree(texte) : convertit une durée comme '1h05m09s', '2h', '45m', '90s' ou '1h30s' en secondes (entier). L'ordre h, m, s est obligatoire, chaque partie est facultative mais il en faut au moins une. Tout autre texte lève ValueError.",
+   "solution": "import re\ndef duree(t):\n m=re.fullmatch(r'(?:([0-9]+)h)?(?:([0-9]+)m)?(?:([0-9]+)s)?',t)\n if not t or not m: raise ValueError(t)\n h,k,s=(int(x or 0) for x in m.groups()); return h*3600+k*60+s",
+   "tests": "assert duree('1h05m09s')==3909 and duree('2h')==7200 and duree('45m')==2700 and duree('90s')==90 and duree('1h30s')==3630\nfor x in ('','abc','5','30s1h','1h 5m','-5m','1h2h'):\n try: duree(x)\n except ValueError: continue\n raise AssertionError(x)"
+  },
+  {
+   "goal": "ordre_taches(deps) : deps est un dict tâche -> liste des tâches à faire avant elle (certaines peuvent ne pas être des clés). Renvoie une liste de toutes les tâches dans un ordre valable ; à égalité, ordre alphabétique (on prend toujours la plus petite tâche disponible). Lève ValueError s'il y a un cycle.",
+   "solution": "import heapq\ndef ordre_taches(d):\n t=set(d)|{x for v in d.values() for x in v}; r=[]\n while t:\n  p=sorted(x for x in t if not any(y in t for y in d.get(x,())))\n  if not p: raise ValueError('cycle')\n  r.append(p[0]); t.remove(p[0])\n return r",
+   "tests": "assert ordre_taches({'c':['a','b'],'b':['a']})==['a','b','c']; assert ordre_taches({'z':[],'a':['z'],'b':[]})==['b','z','a']; assert ordre_taches({})==[]\nassert ordre_taches({'x':['w','w']})==['w','x']\nfor g in ({'a':['b'],'b':['a']},{'a':['a']}):\n try: ordre_taches(g)\n except ValueError: continue\n raise AssertionError"
+  },
+  {
+   "goal": "classe CacheLRU(capacite) avec lire(cle, defaut=None) et ecrire(cle, valeur). Quand la capacité est dépassée, la clé la moins récemment lue ou écrite est retirée. Réécrire une clé existante la rend récente sans rien retirer. Une valeur None est une valeur valable. Capacité 0 : rien n'est gardé.",
+   "solution": "from collections import OrderedDict\nclass CacheLRU:\n def __init__(s,c): s.c=c; s.d=OrderedDict()\n def lire(s,k,defaut=None):\n  if k not in s.d: return defaut\n  s.d.move_to_end(k); return s.d[k]\n def ecrire(s,k,v):\n  s.d[k]=v; s.d.move_to_end(k)\n  while len(s.d)>s.c: s.d.popitem(last=False)",
+   "tests": "c=CacheLRU(2); c.ecrire('a',1); c.ecrire('b',2); assert c.lire('a')==1; c.ecrire('c',3); assert c.lire('b')is None and c.lire('a')==1\nc.ecrire('a',9); assert c.lire('c')==3 and c.lire('a')==9; c.ecrire('n',None); assert c.lire('n','x')is None and c.lire('c','x')=='x'\nz=CacheLRU(0); z.ecrire('a',1); assert z.lire('a',5)==5"
+  },
+  {
+   "goal": "evaluer(expression) : calcule une expression avec + - * /, parenthèses, espaces, nombres décimaux et moins unaire, avec les priorités usuelles, sans utiliser eval, exec ni ast. Renvoie un float. Expression invalide : ValueError. Division par zéro : ZeroDivisionError.",
+   "solution": "import re\ndef evaluer(e):\n t=re.findall(r'[0-9]+(?:[.][0-9]+)?|\\S',e); i=0\n def v():\n  return t[i] if i<len(t) else ''\n def f():\n  nonlocal i\n  x=v(); i+=1\n  if x=='-': return -f()\n  if x=='(':\n   r=s()\n   if v()!=')': raise ValueError(e)\n   i+=1; return r\n  if not re.fullmatch(r'[0-9.]+',x) or x=='.': raise ValueError(e)\n  return float(x)\n def p():\n  nonlocal i\n  r=f()\n  while v() in ('*','/'):\n   o=v(); i+=1; b=f(); r=r*b if o=='*' else r/b\n  return r\n def s():\n  nonlocal i\n  r=p()\n  while v() in ('+','-'):\n   o=v(); i+=1; b=p(); r=r+b if o=='+' else r-b\n  return r\n r=s()\n if i<len(t): raise ValueError(e)\n return r",
+   "tests": "assert evaluer('2+3*4')==14 and evaluer('(2+3)*4')==20 and evaluer('-(2-5)*2')==6 and evaluer('8/4/2')==1 and evaluer('10-3-2')==5 and abs(evaluer(' 1.5 * -2 ')+3)<1e-9\nfor x in ('','2+','(1','1)','2 3','a+1'):\n try: evaluer(x)\n except ValueError: continue\n raise AssertionError(x)\ntry: evaluer('1/0'); raise AssertionError\nexcept ZeroDivisionError: pass"
+  },
+  {
+   "goal": "lire_csv(ligne) : découpe une ligne CSV séparée par des virgules en liste de champs, sans utiliser le module csv. Un champ entre guillemets peut contenir des virgules, et un guillemet y est doublé (\"\"). Les espaces sont conservés. Une ligne vide donne [''].",
+   "solution": "def lire_csv(l):\n r=[];c='';q=False;i=0\n while i<len(l):\n  x=l[i]\n  if q:\n   if x=='\"':\n    if l[i+1:i+2]=='\"': c+='\"'; i+=1\n    else: q=False\n   else: c+=x\n  elif x=='\"': q=True\n  elif x==',': r.append(c); c=''\n  else: c+=x\n  i+=1\n return r+[c]",
+   "tests": "assert lire_csv('a,b,c')==['a','b','c'] and lire_csv('')==[''] and lire_csv('a,,')==['a','',''] and lire_csv('\"x,y\",z')==['x,y','z'] and lire_csv('\"il dit \"\"oui\"\"\", b')==['il dit \"oui\"',' b'] and lire_csv('\"\",1')==['','1']"
+  },
+  {
+   "goal": "romain(n) : convertit un entier de 1 à 3999 en chiffres romains (soustractifs : IV, IX, XL, XC, CD, CM). Hors de ces bornes, ou si n n'est pas un entier (True compris), lève ValueError.",
+   "solution": "def romain(n):\n if type(n) is not int or not 1<=n<=3999: raise ValueError(n)\n r=''\n for v,s in ((1000,'M'),(900,'CM'),(500,'D'),(400,'CD'),(100,'C'),(90,'XC'),(50,'L'),(40,'XL'),(10,'X'),(9,'IX'),(5,'V'),(4,'IV'),(1,'I')):\n  while n>=v: r+=s; n-=v\n return r",
+   "tests": "assert romain(1994)=='MCMXCIV' and romain(3999)=='MMMCMXCIX' and romain(4)=='IV' and romain(58)=='LVIII'\nfor x in (0,4000,-1,2.5,True,'5'):\n try: romain(x)\n except ValueError: continue\n raise AssertionError(x)"
+  },
+  {
+   "goal": "plus_court(grille) : grille est une liste de chaînes de même longueur, '#' = mur, '.' = libre, 'D' = départ, 'A' = arrivée. Renvoie le nombre minimal de pas (haut, bas, gauche, droite) de D à A, ou -1 si c'est impossible.",
+   "solution": "from collections import deque\ndef plus_court(g):\n p={(i,j):c for i,l in enumerate(g) for j,c in enumerate(l)}\n d=next(k for k,c in p.items() if c=='D'); q=deque([(d,0)]); vu={d}\n while q:\n  (i,j),n=q.popleft()\n  if p[i,j]=='A': return n\n  for k in ((i+1,j),(i-1,j),(i,j+1),(i,j-1)):\n   if p.get(k,'#')!='#' and k not in vu: vu.add(k); q.append((k,n+1))\n return -1",
+   "tests": "assert plus_court(['D.A'])==2 and plus_court(['D#A'])==-1 and plus_court(['D#A','.#.','...'])==6 and plus_court(['A..','##.','D..'])==6 and plus_court(['.'*60]*59+['D'+'.'*58+'A'])==59"
+  },
+  {
+   "goal": "tranches(nombres) : reçoit des entiers dans le désordre, avec doublons possibles, et renvoie un texte de plages compactes triées : [1,2,3,5,7,8] donne '1-3,5,7-8'. Deux nombres consécutifs forment une plage. Les négatifs sont possibles : [-3,-2,0] donne '-3--2,0'. Liste vide : ''.",
+   "solution": "def tranches(v):\n r=[]\n for x in sorted(set(v)):\n  if r and x==r[-1][1]+1: r[-1][1]=x\n  else: r.append([x,x])\n return ','.join(str(a) if a==b else f'{a}-{b}' for a,b in r)",
+   "tests": "assert tranches([1,2,3,5,7,8])=='1-3,5,7-8' and tranches([8,7,7,1])=='1,7-8' and tranches([-3,-2,0])=='-3--2,0' and tranches([])=='' and tranches([4])=='4'"
+  },
+  {
+   "goal": "repartir(total_centimes, parts) : répartit un montant entier de centimes selon une liste de poids entiers positifs ou nuls. Renvoie une liste d'entiers dont la somme est exactement total_centimes : d'abord la partie entière de chaque quote-part, puis les centimes restants un par un aux plus grands restes, à égalité au premier de la liste. Somme des poids nulle : ValueError. N'utilise pas de flottants.",
+   "solution": "def repartir(t,p):\n s=sum(p)\n if s==0: raise ValueError\n r=[t*x//s for x in p]\n for i in sorted(range(len(p)),key=lambda i:(-(t*p[i]%s),i))[:t-sum(r)]: r[i]+=1\n return r",
+   "tests": "assert repartir(100,[1,1,1])==[34,33,33] and repartir(10,[0,1,2])==[0,3,7] and repartir(5,[1,1])==[3,2] and repartir(0,[1,2])==[0,0]\nassert repartir(10**18+1,[1,1,1])==[333333333333333334,333333333333333334,333333333333333333]\ntry: repartir(5,[0,0]); raise AssertionError\nexcept ValueError: pass"
+  },
+  {
+   "goal": "differences(ancien, nouveau) : compare deux dict imbriqués et renvoie un dict chemin -> (ancienne valeur, nouvelle valeur) pour chaque différence. Le chemin relie les clés par des points. Une clé absente d'un côté vaut None de ce côté. On ne descend que si les deux valeurs sont des dict ; sinon on compare les valeurs entières.",
+   "solution": "def differences(a,b,p=''):\n r={}\n for k in {**a,**b}:\n  x,y=a.get(k),b.get(k); c=p+str(k)\n  if isinstance(x,dict) and isinstance(y,dict): r.update(differences(x,y,c+'.'))\n  elif x!=y: r[c]=(x,y)\n return r",
+   "tests": "assert differences({'a':1,'b':{'c':2,'d':3}},{'a':1,'b':{'c':5},'e':6})=={'b.c':(2,5),'b.d':(3,None),'e':(None,6)}; assert differences({},{})=={}; assert differences({'a':{'x':1}},{'a':3})=={'a':({'x':1},3)}; assert differences({'a':{'b':{'c':1}}},{'a':{'b':{'c':2}}})=={'a.b.c':(1,2)}"
+  },
+  {
+   "goal": "limiter(evenements, maximum, fenetre) : evenements est une liste croissante d'instants (secondes). Renvoie la liste de booléens disant si chaque événement est accepté : il l'est si moins de `maximum` événements ACCEPTÉS ont eu lieu dans l'intervalle ]t - fenetre, t]. Les événements refusés ne comptent pas.",
+   "solution": "def limiter(e,m,f):\n a=[];r=[]\n for t in e:\n  a=[x for x in a if x>t-f]; ok=len(a)<m; r.append(ok)\n  if ok: a.append(t)\n return r",
+   "tests": "assert limiter([0,1,2,10,11],2,10)==[True,True,False,True,True] and limiter([0,0,0],1,5)==[True,False,False] and limiter([],3,1)==[] and limiter([1,2],0,5)==[False,False] and limiter([0,4,5,9,10],1,5)==[True,False,True,False,True]"
+  }
+ ]
+}

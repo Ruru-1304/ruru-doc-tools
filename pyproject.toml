@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruru-doc-tools"
+version = "0.1.0"
+description = "Cut documents at their headings, and check what a language model says about them"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdfium2>=4.30"]
+
+[project.scripts]
+ruru-doc-tools = "ruru_doc_tools.__main__:main"
+
+[tool.setuptools]
+packages = ["ruru_doc_tools"]
